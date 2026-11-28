@@ -1,0 +1,11 @@
+
+from selenium import webdriver
+
+driver = webdriver.Chrome()
+
+try:
+    driver.get("https://www.walmart.ca")
+    print("ChromeDriver is working!")
+    print("Page title:", driver.title)
+finally:
+    driver.quit()
